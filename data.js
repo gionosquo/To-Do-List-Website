@@ -1,3 +1,4 @@
+// To-Do List Gion - Final Version
 // 1. Ambil Elemen-Elemen DOM Penting
 const todoList = document.getElementById('todo-list');
 const openFormBtn = document.getElementById('open-form-btn');
