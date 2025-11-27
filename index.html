@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List Gion</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <div class="background-color">
+        <div class="todo-card">
+            <h2 class="card-title">MY LIST</h2>
+
+            <ul id="todo-list">
+                </ul>
+            
+            <button class="add-task-btn" id="open-form-btn">
+                <i class="fas fa-plus"></i>
+            </button>
+            <div class="add-task-label">Tambah Tugas</div>
+            
+        </div>
+    </div>
+    
+    <div class="input-popup" id="input-popup">
+        <form id="todo-form">
+            <input 
+                type="text" 
+                id="task-input" 
+                placeholder="Masukkan tugas..." 
+                required 
+            >
+            <button type="submit">Tambah</button>
+            <button type="button" id="cancel-btn">Batal</button>
+        </form>
+    </div>
+
+    <script src="data.js"></script> 
+</body>
+</html>
